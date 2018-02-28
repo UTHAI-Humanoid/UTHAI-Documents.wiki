@@ -1,4 +1,4 @@
-<img src="https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/ROBOTIS-THORMANG3/THORMANG3_Main.png?raw=true" align="right" width="50%" />  
+<img src="https://github.com/UTHAI-Humanoid/UTHAI-Documents/blob/master/wiki-images/UTHAI_Main.png?raw=true" align="right" width="50%" />  
 
 1. **Getting Started**
     1. [[Introduction]]
