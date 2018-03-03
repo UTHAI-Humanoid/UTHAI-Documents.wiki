@@ -23,5 +23,8 @@
 4. **Gazebo Simulation**
     1. [[Gazebo installation]]
     2. [[How to execute Gazebo simulation]]
-
+5. **UTHAI Open Hardware**
+    1. [[Hardware Mechanics]]
+    2. [[Hardware Electronics]]
+    
 [[Sumerize]]
