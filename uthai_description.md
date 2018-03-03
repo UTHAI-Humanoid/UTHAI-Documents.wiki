@@ -2,6 +2,7 @@
 UTHAI URDF Model
 <img src="https://github.com/UTHAI-Humanoid/UTHAI-Documents/blob/master/wiki-images/uthai_urdf_rviz.png?raw=true"/>
 
+
 ### 2. Make a URDF Model  
 [URDF-ROS Wiki](http://wiki.ros.org/urdf)
 
